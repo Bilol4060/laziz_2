@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ekologik Muammo - A4</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    body {
+      margin: 0;
+      background: #e5e7eb;
+      font-family: sans-serif;
+    }
+
+    /* A4 sahifa */
+    .a4-page {
+      width: 210mm;
+      height: 297mm;
+      margin: 20px auto;
+      padding: 25mm 20mm;
+      page-break-after: always;
+      position: relative;
+      overflow: hidden;
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* Har sahifaga alohida rasm */
+    .page1 {
+      background-image: url('https://images.unsplash.com/photo-1508780709619-79562169bc64');
+    }
+
+    .page2 {
+      background-image: url('https://images.unsplash.com/photo-1497436072909-60f360e1d4b1');
+    }
+
+    .page3 {
+      background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
+    }
+
+    .page4 {
+      background-image: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1');
+    }
+
+    .page5 {
+      background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+    }
+
+    .page6 {
+      background-image: url('https://images.unsplash.com/photo-1472214103451-9374bd1c798e');
+    }
+
+    .page7 {
+      background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e');
+    }
+
+    .page8 {
+      background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+    }
+
+    .page9 {
+      background-image: url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');
+    }
+
+    .page10 {
+      background-image: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');
+    }
+
+    /* Professional gradient overlay */
+    .a4-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg,
+          rgba(0, 60, 40, 0.85),
+          rgba(0, 0, 0, 0.75));
+    }
+
+    /* Matn ustida chiqishi uchun */
+    .a4-page>* {
+      position: relative;
+      z-index: 2;
+    }
+
+    h1,
+    h2 {
+      margin-bottom: 20px;
+      color: white;
+    }
+
+    p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+      font-size: 18px;
+      color: #f3f4f6;
+    }
+
+    @media print {
+      body {
+        background: none;
+      }
+
+      .a4-page {
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 1 -->
+  <div class="a4-page page1">
+    <h1 class="text-4xl font-bold text-center">Hududimizdagi Ekologik Muammo</h1>
+    <p>Atrof-muhitni muhofaza qilish bugungi kunda eng dolzarb masalalardan biridir.</p>
+    <p>Ekologik muammolar butun dunyoda jiddiy xavf tug‘dirmoqda.</p>
+    <p>Hududimizda ham tabiat bilan bog‘liq muammolar mavjud.</p>
+    <p>Aholi sonining ortishi ekologiyaga ta’sir ko‘rsatmoqda.</p>
+    <p>Sanoat korxonalari va transport vositalari zararli gazlar chiqaradi.</p>
+    <p>Tabiiy resurslardan noto‘g‘ri foydalanish muammoni kuchaytiradi.</p>
+    <p>Chiqindilarni nazoratsiz tashlash keng tarqalgan holatdir.</p>
+    <p>Suv va havo sifati pasayib bormoqda.</p>
+    <p>Bu esa inson salomatligiga salbiy ta’sir qiladi.</p>
+    <p>Shuning uchun ekologiyani asrash har birimizning vazifamizdir.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="a4-page page2">
+    <h2 class="text-3xl font-bold">Havo Ifloslanishi</h2>
+    <p>Havo ifloslanishi hududimizdagi asosiy muammolardan biridir.</p>
+    <p>Avtomobillar soni yil sayin ortib bormoqda.</p>
+    <p>Transport vositalari atmosferaga zararli gazlar chiqaradi.</p>
+    <p>Zavod va fabrikalar ham havoni ifloslantiradi.</p>
+    <p>Ko‘mir va gazdan foydalanish ham salbiy ta’sir ko‘rsatadi.</p>
+    <p>Chang va tutun ko‘payishi nafas olish kasalliklarini keltirib chiqaradi.</p>
+    <p>Bolalar va keksalar bunga ko‘proq ta’sirchan bo‘ladi.</p>
+    <p>Havoning sifati pasayishi iqlimga ham ta’sir qiladi.</p>
+    <p>Daraxtlarning kamayishi vaziyatni yanada og‘irlashtiradi.</p>
+    <p>Havo tozaligini saqlash uchun yashil hududlarni ko‘paytirish zarur.</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="a4-page page3">
+    <h2 class="text-3xl font-bold">Suvning Ifloslanishi</h2>
+    <p>Suv hayot manbai hisoblanadi.</p>
+    <p>Hududimizdagi ayrim suv manbalari ifloslanmoqda.</p>
+    <p>Maishiy chiqindilar ko‘pincha suvga tashlanadi.</p>
+    <p>Kimyoviy moddalar suv tarkibini buzadi.</p>
+    <p>Bu baliqlar va boshqa suv jonzotlariga zarar yetkazadi.</p>
+    <p>Ichimlik suvi sifati pasayadi.</p>
+    <p>Suv orqali turli kasalliklar tarqalishi mumkin.</p>
+    <p>Suvni tejash madaniyati yetarli emas.</p>
+    <p>Suv resurslari cheklangan hisoblanadi.</p>
+    <p>Shuning uchun suvni asrash va toza saqlash muhimdir.</p>
+  </div>
+
+  <!-- 4 -->
+  <div class="a4-page page4">
+    <h2 class="text-3xl font-bold">Chiqindilar Muammosi</h2>
+    <p>Chiqindilar soni ortib bormoqda.</p>
+    <p>Plastmassa buyumlar uzoq vaqt parchalanmaydi.</p>
+    <p>Poligonlar tez to‘lib bormoqda.</p>
+    <p>Chiqindilarni saralash tizimi yetarli emas.</p>
+    <p>Ko‘chalarda chiqindilar tashlab ketilmoqda.</p>
+    <p>Bu atrof-muhit ko‘rinishini buzadi.</p>
+    <p>Yer va suv ifloslanadi.</p>
+    <p>Hayvonlar chiqindilar sabab zarar ko‘radi.</p>
+    <p>Qayta ishlash madaniyati rivojlanishi kerak.</p>
+    <p>Har bir inson chiqindini to‘g‘ri tashlashi zarur.</p>
+  </div>
+
+  <!-- 5 -->
+  <div class="a4-page page5">
+    <h2 class="text-3xl font-bold">Daraxtlarning Kesilishi</h2>
+    <p>Daraxtlar tabiatning muhim qismidir.</p>
+    <p>Ular havoni tozalaydi.</p>
+    <p>Hududimizda ba’zi joylarda daraxtlar kesilmoqda.</p>
+    <p>Yangi qurilishlar yashil hududlarni kamaytirmoqda.</p>
+    <p>O‘rmonlarning kamayishi iqlim o‘zgarishiga sabab bo‘ladi.</p>
+    <p>Issiq kunlar soni ortib bormoqda.</p>
+    <p>Qurg‘oqchilik xavfi kuchayadi.</p>
+    <p>Hayvonlar yashash joyidan ayriladi.</p>
+    <p>Daraxt ekish ekologiyani yaxshilaydi.</p>
+    <p>Yashil hududlarni saqlash barchamiz uchun muhimdir.</p>
+  </div>
+
+  <!-- 6 -->
+  <div class="a4-page page6">
+    <h2 class="text-3xl font-bold">Iqlim O‘zgarishi</h2>
+    <p>Iqlim o‘zgarishi global muammo hisoblanadi.</p>
+    <p>Harorat yil sayin oshmoqda.</p>
+    <p>Qish fasli qisqarib bormoqda.</p>
+    <p>Yoz juda issiq kelmoqda.</p>
+    <p>Yomg‘ir miqdori notekis taqsimlanmoqda.</p>
+    <p>Bu qishloq xo‘jaligiga ta’sir qiladi.</p>
+    <p>Hosildorlik kamayishi mumkin.</p>
+    <p>Tabiiy ofatlar ko‘paymoqda.</p>
+    <p>Inson faoliyati iqlimga ta’sir ko‘rsatmoqda.</p>
+    <p>Ekologik muammolarni kamaytirish orqali iqlimni muhofaza qilish mumkin.</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="a4-page page7">
+    <h2 class="text-3xl font-bold">Hayvonot va O‘simlik Dunyosi</h2>
+    <p>Tabiatdagi muvozanat juda muhimdir.</p>
+    <p>Ba’zi hayvon turlari kamayib bormoqda.</p>
+    <p>Yashash joylari qisqarmoqda.</p>
+    <p>O‘simliklar ham zarar ko‘rmoqda.</p>
+    <p>Ifloslanish biologik xilma-xillikka ta’sir qiladi.</p>
+    <p>Noyob turlar yo‘qolish xavfi ostida.</p>
+    <p>Tabiat zanjiri buzilishi mumkin.</p>
+    <p>Qo‘riqxonalar tashkil etish muhimdir.</p>
+    <p>O‘simliklarni asrash zarur.</p>
+    <p>Har bir inson tabiatga ehtiyotkor munosabatda bo‘lishi kerak.</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="a4-page page8">
+    <h2 class="text-3xl font-bold">Yechimlar</h2>
+    <p>Ekologik muammolarning yechimi mavjud.</p>
+    <p>Avvalo chiqindilarni kamaytirish kerak.</p>
+    <p>Plastmassa o‘rniga ekologik mahsulotlar ishlatish lozim.</p>
+    <p>Daraxt ekish tadbirlarini ko‘paytirish zarur.</p>
+    <p>Jamoat transportidan ko‘proq foydalanish foydali.</p>
+    <p>Velosiped va piyoda yurish sog‘liq uchun ham yaxshi.</p>
+    <p>Suv va elektr energiyasini tejash kerak.</p>
+    <p>Aholining ekologik savodxonligini oshirish muhim.</p>
+    <p>Maktablarda ekologiya darslari o‘tilishi kerak.</p>
+    <p>Birgalikda harakat qilsak, muammoni kamaytirish mumkin.</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="a4-page page9">
+    <h2 class="text-3xl font-bold">Bizning Mas’uliyatimiz</h2>
+    <p>Ekologiyani asrash davlatninggina vazifasi emas.</p>
+    <p>Har bir fuqaro javobgardir.</p>
+    <p>Tabiatni ifloslantirmaslik burchimizdir.</p>
+    <p>Bolalarga to‘g‘ri tarbiya berish muhim.</p>
+    <p>Tozalikka rioya qilish kerak.</p>
+    <p>Chiqindilarni yerga tashlamaslik zarur.</p>
+    <p>Daraxtlarga zarar yetkazmaslik lozim.</p>
+    <p>Tabiat boyliklarini tejash kerak.</p>
+    <p>Ekologik tadbirlarda faol qatnashish foydali.</p>
+    <p>Shunda kelajak avlod uchun toza muhit qoldiramiz.</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="a4-page page10 text-center flex flex-col justify-center">
+    <h2 class="text-4xl font-bold mb-6">Xulosa</h2>
+    <p>Ekologik muammolar jiddiy e’tibor talab qiladi.</p>
+    <p>Hududimizdagi vaziyatni yaxshilash mumkin.</p>
+    <p>Buning uchun ongli yondashuv zarur.</p>
+    <p>Tabiat bizning umumiy boyligimizdir.</p>
+    <p>Uni asrash har birimizning burchimizdir.</p>
+    <p>Toza havo va suv sog‘liq garovidir.</p>
+    <p>Yashil hududlar hayot sifatini oshiradi.</p>
+    <p>Ekologik madaniyatni rivojlantirish kerak.</p>
+    <p>Birgalikda harakat qilsak, natijaga erishamiz.</p>
+    <p>Tabiatni asraylik va uni kelajak avlodga sog‘lom holda topshiraylik.</p>
+  </div>
+
+</body>
+
+</html>
